@@ -1,0 +1,5 @@
+{
+  "name": "Copy of RiskGuard AI",
+  "description": "Intelligent Risk Detection & Alert System powered by Gemini 2.5. Upload datasets to automatically detect anomalies, calculate risk scores, and visualize threats.",
+  "requestFramePermissions": []
+}
